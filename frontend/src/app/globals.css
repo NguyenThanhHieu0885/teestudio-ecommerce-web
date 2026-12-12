@@ -1,0 +1,431 @@
+@import "tailwindcss";
+@config "../../tailwind.config.ts";
+
+@theme {
+  --font-sans: var(--font-inter), Arial, sans-serif;
+
+  --color-surface: #ffffff;
+  --color-surface-dim: #d6dade;
+  --color-surface-bright: #f6fafe;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f0f4f8;
+  --color-surface-container: #eaeef2;
+  --color-surface-container-high: #e4e9ed;
+  --color-surface-container-highest: #dfe3e7;
+  --color-on-surface: #171c1f;
+  --color-on-surface-variant: #3e4850;
+  --color-inverse-surface: #2c3134;
+  --color-inverse-on-surface: #edf1f5;
+  --color-outline: #6e7881;
+  --color-outline-variant: #bec8d2;
+  --color-surface-tint: #006591;
+
+  --color-primary: #006591;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #0ea5e9;
+  --color-on-primary-container: #003751;
+  --color-inverse-primary: #89ceff;
+
+  --color-secondary: #006398;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #5bb8fe;
+  --color-on-secondary-container: #00476e;
+  --color-secondary-fixed: #cce5ff;
+  --color-secondary-fixed-dim: #93ccff;
+  --color-on-secondary-fixed: #001d31;
+  --color-on-secondary-fixed-variant: #004b73;
+
+  --color-tertiary: #396477;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #76a1b6;
+  --color-on-tertiary-container: #01384a;
+  --color-tertiary-fixed: #bee9ff;
+  --color-tertiary-fixed-dim: #a1cde3;
+  --color-on-tertiary-fixed: #001f2a;
+  --color-on-tertiary-fixed-variant: #1e4c5f;
+
+  --color-error: #ea580c;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+
+  --color-primary-fixed: #c9e6ff;
+  --color-primary-fixed-dim: #89ceff;
+  --color-on-primary-fixed: #001e2f;
+  --color-on-primary-fixed-variant: #004c6e;
+
+  --color-background: #f6fafe;
+  --color-on-background: #171c1f;
+  --color-surface-variant: #dfe3e7;
+  --color-surface-alt: #f8fafc;
+  --color-text-main: #0f172a;
+  --color-text-secondary: #475569;
+  --color-text-muted: #94a3b8;
+  --color-border: #e2e8f0;
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-accent: #6366f1;
+
+  --spacing-base: 24px;
+  --spacing-gutter: 16px;
+  --spacing-sidebar-w: 260px;
+  --spacing-header-h: 64px;
+  --spacing-control-h: 40px;
+
+  --text-headline-lg: 28px;
+  --text-headline-lg--line-height: 36px;
+  --text-headline-lg--font-weight: 800;
+  --text-headline-lg--letter-spacing: 0;
+  --text-headline-lg-mobile: 24px;
+  --text-headline-lg-mobile--line-height: 32px;
+  --text-headline-lg-mobile--font-weight: 800;
+  --text-card-title: 17px;
+  --text-card-title--line-height: 24px;
+  --text-card-title--font-weight: 700;
+  --text-sidebar-item: 14px;
+  --text-sidebar-item--line-height: 20px;
+  --text-sidebar-item--font-weight: 600;
+  --text-body-md: 14px;
+  --text-body-md--line-height: 20px;
+  --text-body-sm: 13px;
+  --text-body-sm--line-height: 18px;
+  --text-label-bold: 12px;
+  --text-label-bold--line-height: 16px;
+  --text-label-bold--font-weight: 700;
+  --text-label-bold--letter-spacing: 0.05em;
+  --text-button-text: 14px;
+  --text-button-text--line-height: 20px;
+  --text-button-text--font-weight: 600;
+
+  --shadow-admin-card: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* =========================================
+   TEESTUDIO – LIGHT MINIMALIST DESIGN SYSTEM
+   ========================================= */
+
+:root {
+  --font-inter: "Inter", sans-serif;
+
+  /* Primary – Sky Blue (Light) */
+  --color-primary: #0ea5e9;
+  --color-primary-dark: #0284c7;
+  --color-primary-light: #e0f2fe;
+  --color-primary-mid: #bae6fd;
+
+  /* Accent – Indigo hint */
+  --color-accent: #6366f1;
+  --color-accent-light: #ede9fe;
+
+  /* Surface & Backgrounds */
+  --color-bg: #f1f5f9;
+  --color-surface: #ffffff;
+  --color-surface-2: #f8fafc;
+  --color-border: #e2e8f0;
+  --color-border-light: #f1f5f9;
+
+  /* Text */
+  --color-text-primary: #0f172a;
+  --color-text-secondary: #475569;
+  --color-text-muted: #94a3b8;
+
+  /* Semantic */
+  --color-success: #10b981;
+  --color-success-light: #d1fae5;
+  --color-warning: #f59e0b;
+  --color-error: #ea580c;
+
+  /* Shadow */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08), 0 2px 6px rgba(0, 0, 0, 0.04);
+  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.10), 0 4px 12px rgba(0, 0, 0, 0.04);
+  --shadow-hover: 0 20px 48px rgba(14, 165, 233, 0.12), 0 6px 16px rgba(0, 0, 0, 0.06);
+}
+
+/* =========================================
+   RESET & BASE
+   ========================================= */
+@layer base {
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-inter), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: var(--color-bg);
+    color: var(--color-text-primary);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* =========================================
+   ANT DESIGN APP WRAPPER OVERRIDES
+   ========================================= */
+@layer base {
+  .ant-app {
+    background-color: transparent !important;
+    color: inherit !important;
+    font-family: inherit !important;
+  }
+
+  .ant-app a {
+    color: inherit;
+    text-decoration: inherit;
+  }
+
+  .ant-app a:hover {
+    color: inherit;
+  }
+}
+
+/* =========================================
+   UTILITY CLASSES
+   ========================================= */
+
+.container-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section-padding {
+  padding: 64px 0;
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #0ea5e9 0%, #6366f1 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.admin-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+
+.admin-card-hover {
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.admin-card-hover:hover {
+  border-color: #76a1b6;
+  transform: translateY(-2px);
+}
+
+/* =========================================
+   ADMIN LAYOUT GUARDRAILS
+   Cac class nay giu layout admin on dinh ngay ca khi utility custom bi cache.
+   ========================================= */
+.admin-dashboard-shell {
+  --admin-sidebar-current-w: 260px;
+  min-height: 100vh;
+  background: #f6fafe;
+  color: #0f172a;
+  font-family: var(--font-inter), Arial, sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.admin-dashboard-shell--sidebar-collapsed {
+  --admin-sidebar-current-w: 72px;
+}
+
+.admin-sidebar-desktop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 30;
+  display: none;
+  width: var(--admin-sidebar-current-w);
+  height: 100vh;
+  flex-direction: column;
+  border-right: 1px solid #e2e8f0;
+  background: #ffffff;
+  padding-top: 24px;
+  padding-bottom: 24px;
+  overflow: hidden;
+  transition: width 0.2s ease;
+}
+
+.admin-content-area {
+  width: 100%;
+  min-height: 100vh;
+  transition: padding-left 0.2s ease;
+}
+
+.admin-main {
+  width: 100%;
+  max-width: 1600px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 12px 16px 48px;
+}
+
+.admin-main>*+* {
+  margin-top: 24px;
+}
+
+@media (min-width: 768px) {
+  .admin-sidebar-desktop {
+    display: flex;
+  }
+
+  .admin-content-area {
+    padding-left: var(--admin-sidebar-current-w);
+  }
+
+  .admin-main {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+}
+
+/* =========================================
+   ANIMATIONS
+   ========================================= */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.5s ease-out forwards;
+}
+
+.animate-float {
+  animation: float 3.5s ease-in-out infinite;
+}
+
+/* =========================================
+   ANT DESIGN SUBTLE OVERRIDES
+   ========================================= */
+.ant-btn-primary {
+  font-weight: 600 !important;
+  letter-spacing: 0.01em !important;
+}
+
+.design-detail-modal .ant-modal-content {
+  overflow: hidden;
+}
+
+.design-detail-modal .ant-modal-close {
+  inset-inline-end: 30px;
+  top: 14px;
+  z-index: 3;
+  width: 34px;
+  height: 34px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #475569;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.08);
+}
+
+.design-detail-modal .ant-modal-close:hover,
+.design-detail-modal .ant-modal-close:focus-visible {
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+.design-detail-modal .design-detail-modal-scroll {
+  max-height: calc(100vh - 128px);
+  overflow-y: auto;
+  padding: 4px 28px 24px 24px;
+  scrollbar-gutter: stable;
+}
+
+.design-detail-modal .design-revision-note-field .ant-input-textarea-show-count::after {
+  display: block;
+  float: none;
+  margin-top: 4px;
+  text-align: right;
+  color: #94a3b8;
+  font-size: 12px;
+  line-height: 16px;
+}
+
+/* =========================================
+   HOMEPAGE GLASSMORPHISM & PARALLAX
+   ========================================= */
+
+/* Nền Mesh Gradient động */
+.mesh-gradient-bg {
+  background:
+    radial-gradient(at 0% 0%, rgba(224, 242, 254, 1) 0px, transparent 50%),
+    radial-gradient(at 100% 0%, rgba(203, 213, 225, 0.7) 0px, transparent 50%),
+    radial-gradient(at 100% 100%, rgba(241, 245, 249, 1) 0px, transparent 50%),
+    radial-gradient(at 0% 100%, rgba(219, 234, 254, 0.8) 0px, transparent 50%);
+  background-color: #f8fafc;
+  background-attachment: fixed;
+  background-size: 200% 200%;
+  animation: meshFlow 15s ease infinite alternate;
+}
+
+@keyframes meshFlow {
+  0% {
+    background-position: 0% 0%;
+  }
+
+  100% {
+    background-position: 100% 100%;
+  }
+}
+
+/* Thẻ kính mờ lơ lửng */
+.glass-card {
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.05);
+  border-radius: 20px;
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.08);
+  border-color: rgba(255, 255, 255, 0.8);
+}
+
+/* Header viên thuốc (Floating Pill) */
+.floating-glass-header {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.1);
+  border-radius: 100px;
+}
